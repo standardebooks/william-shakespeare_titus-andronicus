@@ -31,21 +31,21 @@
 		<dc:title id="title">Titus Andronicus</dc:title>
 		<meta property="file-as" refines="#title">Titus Andronicus</meta>
 		<dc:subject id="subject-1">Tragedies</dc:subject>
-		<dc:subject id="subject-2">Andronicus, Titus (Legendary character)--Drama</dc:subject>
-		<dc:subject id="subject-3">Goths--Drama</dc:subject>
-		<dc:subject id="subject-4">Generals--Drama</dc:subject>
-		<dc:subject id="subject-5">Rome--History--Germanic invasions, 3rd-6th centuries--Drama</dc:subject>
-		<dc:subject id="subject-6">Historical drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2001009136</meta>
+		<dc:subject id="subject-2">Andronicus, Titus (Legendary character)--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Goths--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008118259</meta>
+		<dc:subject id="subject-4">Generals--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008105090</meta>
+		<dc:subject id="subject-5">Rome--History--Germanic invasions, 3rd-6th centuries--Drama</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Historical drama</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85061150</meta>
 		<meta property="schema:genre">Drama</meta>
